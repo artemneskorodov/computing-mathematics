@@ -25,3 +25,5 @@
 ### 4. Экстраполяция
  - [решение](./4-extrapolation/solution.ipynb)
 
+### 5. Численное интегрирование
+ - [решение](./5-integration/solution.ipynb)
